@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-groq
+groq
+python-dotenv
+fastapi
+uvicorn
+pydantic>=2.0.0
+pymongo
+langchain-community
+tiktoken
+langchain_openai
+IPython
+sentence-transformers
+langchain-huggingface
